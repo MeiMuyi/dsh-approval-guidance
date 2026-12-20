@@ -45,11 +45,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797772456,
+          "publishTimestamp": 1797772812,
           "source": {
             "type": "git",
             "url": "https://github.com/MeiMuyi/dsh-approval-guidance",
-            "commit": "8cf8b6b16029adfb58eb4b1676f46c5397331c8e"
+            "commit": "bf281fd58716024225d1c6f88879feec3c43de1a"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1"
