@@ -1,0 +1,49 @@
+{
+  "name": "dsh-approval-guidance",
+  "version": "1.0.0",
+  "description": "Adds an optional guidance box below DeepSeek Harness tool approval prompts. The note is sent to the agent as your next user message and applies from the next step; it does not change the pending call.",
+  "license": "MIT",
+  "author": "Muyi_Mei",
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "approval",
+    "guidance",
+    "prompt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeiMuyi/dsh-approval-guidance.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-approval",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  }
+}
