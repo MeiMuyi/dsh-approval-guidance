@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "title": {
+    "en": "MeiMuyi's DSH plugins",
+    "zh": "MeiMuyi 的 DSH 插件"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins maintained by MeiMuyi.",
+    "zh": "由 MeiMuyi 维护的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "interaction": {
+        "title": { "en": "Interaction", "zh": "交互" }
+      }
+    },
+    "labels": {
+      "approval": {
+        "title": { "en": "Approval", "zh": "审批" }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-approval-guidance",
+      "title": {
+        "en": "Approval guidance",
+        "zh": "审批补充说明"
+      },
+      "description": {
+        "en": "Adds an optional guidance box below tool approval prompts in DSH. The note is sent to the agent as your next user message and applies from the next step, affecting only later steps in the current session; it does not change the pending call. With either Allow or Reject, the note is sent first and the decision is submitted after the Host accepts it.",
+        "zh": "在 DSH 的工具审批卡片下方增加可选的说明框。说明会作为你的下一条用户消息发给 Agent，从下一步生效，仅影响当前会话的后续步骤，不会改变这次等待审批的调用。无论允许还是拒绝，插件都会先发送说明，Host 接收后再提交决定。"
+      },
+      "icon": "icon.svg",
+      "author": "MeiMuyi",
+      "homepage": "https://github.com/MeiMuyi/dsh-approval-guidance",
+      "repository": {
+        "url": "https://github.com/MeiMuyi/dsh-approval-guidance"
+      },
+      "metadata": {
+        "category": "interaction",
+        "keywords": ["approval", "guidance", "permission", "prompt", "steer"],
+        "labels": ["approval"]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797772456,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MeiMuyi/dsh-approval-guidance",
+            "commit": "8cf8b6b16029adfb58eb4b1676f46c5397331c8e"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
