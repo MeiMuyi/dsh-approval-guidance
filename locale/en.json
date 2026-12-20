@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Approval guidance",
-    "description": "Adds an optional guidance box below DeepSeek Harness tool approval prompts. Type a note while deciding, then choose Allow once or Reject. The note is sent to the agent as your next user message and applies from the next step; it does not change the pending tool call. It affects only later steps in the current session, is saved as ordinary session history, and is not a persistent rule. With either decision the note is sent first and the approval is submitted only after the Host accepts it; a failed send leaves the decision pending so you can retry or clear the note. Drafts are kept per approval request while the page stays open. Requires DSH 0.3.0-rc.1 or newer. The plugin adds no network calls beyond the local DSH Host connection."
+    "description": "Adds an optional guidance box below DeepSeek Harness tool approval prompts. Type a note while deciding, then choose Allow once or Reject. The note is sent to the agent as your next user message and applies from the next step; it does not change the pending tool call. It affects only later steps in the current session, is saved as ordinary session history, and is not a persistent rule. With either decision the note is sent first and the approval is submitted only after the Host accepts it; a failed send leaves the decision pending so you can retry or clear the note. Drafts are kept per approval request while the page stays open. Requires DSH 0.3.0-rc.1 or newer. The plugin adds no network calls beyond the local DSH Host connection.",
+    "detail": "docs/DETAIL.md"
   }
 }

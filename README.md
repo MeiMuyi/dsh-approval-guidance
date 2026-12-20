@@ -5,6 +5,8 @@ that adds an optional guidance box below tool approval prompts. While deciding
 whether to allow a privileged action, you can leave a note for the agent: it is
 sent as your next user message and applies from the next step.
 
+![Approval prompt with the optional guidance box below it; the tool details are redacted](docs/preview.png)
+
 - **Approval cards only**: it appears below the existing approval card, which
   keeps its normal **Allow once** and **Reject** controls.
 - **Guidance, not a verdict**: the note cannot change the pending tool call.
